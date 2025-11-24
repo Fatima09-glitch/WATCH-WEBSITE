@@ -1,0 +1,141 @@
+/* Container */
+.adminPanel h1{
+  color: white;
+}
+.adminPanel p{
+  color: white;
+}
+.editMoviesContainer {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 25px;
+  background: #333;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.08);
+  font-family: Arial, sans-serif;
+}
+
+/* Title */
+.editMoviesTitle {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 25px;
+  color: #992020;
+}
+
+/* Form */
+.editForm {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.editInput {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.editInput:focus {
+  border-color: #992020;
+  outline: none;
+  box-shadow: 0 0 4px rgba(0, 119, 255, 0.4);
+}
+
+/* Add Movie Button */
+.editButton {
+  grid-column: 1 / -1;
+  padding: 12px 20px;
+  background-color: #992020;
+  color: black;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.editButton:hover {
+  background-color: white;
+}
+
+/* Table */
+.editTableContainer {
+  overflow-x: auto;
+}
+
+.editTable {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.editTable th,
+.editTable td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.editTable th {
+  background-color: #992020;
+  color: #fff;
+  font-weight: 600;
+}
+
+.editTable tr:nth-child(even) {
+  background-color: #f5f7fa;
+}
+
+.editTable tr:hover {
+  background-color: #e8f0ff;
+}
+
+.dropzone {
+  border: 2px dashed #888;
+  border-radius: 10px;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  margin-bottom: 20px;
+  background: #2b2828;
+  transition: 0.2s ease-in-out;
+}
+
+.dropzone:hover {
+  background: #ececec;
+}
+
+.previewImage {
+  width: 140px;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.tableImage {
+  width: 80px;
+  height: auto;
+  border-radius: 6px;
+}
+
+.editInput {
+  margin-bottom: 10px;
+}
+
+
+/* Remove Button */
+.removeButton {
+  padding: 6px 12px;
+  background-color: #333;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.removeButton:hover {
+  background-color: #992020;
+}

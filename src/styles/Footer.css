@@ -1,0 +1,144 @@
+@media (max-width: 900px) {
+  .footer {
+    height: 150px;
+    padding-top: 5px;
+  }
+
+  .socialMedia svg {
+    font-size: 50px; /* smaller icons */
+    margin: 15px;
+  }
+
+  .footer p {
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .footer {
+    height: auto; /* let it grow naturally on small screens */
+    padding: 15px 0;
+  }
+
+  .socialMedia {
+    display: flex;
+    flex-wrap: wrap; /* icons go to next line if needed */
+    justify-content: center;
+    gap: 10px;
+  }
+
+  .socialMedia svg {
+    font-size: 40px; /* smaller icons on phones */
+    margin: 10px;
+  }
+
+  .footer p {
+    font-size: 0.85rem;
+    padding: 0 10px;
+  }
+}
+
+
+
+
+
+.footer {
+  width: 100%;
+  background-color: #0a0a0a; /* match your main dark background */
+  color: #eee;
+  padding: 30px 20px 10px 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+.footerContent {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.footerLogo h2 {
+  font-family: fantasy;
+  color: #992020; /* matches your headings */
+  margin: 0;
+  font-size: 15px;
+  text-decoration: none;
+  font-weight: lighter;
+}
+
+.footerLinks a {
+  color: #eee;
+  margin: 0 7px;
+  padding: 0%;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: center;
+  align-items: center;
+}
+
+.footerLinks a:hover {
+  color: #992020;
+}
+
+.footerSocials a {
+  color: #eee;
+  margin: 0 5px;
+  font-size: 18px;
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footerSocials a:hover {
+  color: #992020;
+  transform: scale(1.2);
+}
+
+.footerBottom {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #aaa;
+  align-items: center;
+  text-align: center;
+  padding: 0%;
+  margin-right: 45px;
+
+}
+/* logo */
+.footer-logo {
+  width: 50px;       /* adjust size as needed */
+  height: 50px;      /* make width = height for perfect circle */
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;  /* ensures image fills circle without distortion */
+  border: 2px solid #0a0a0a;
+  
+}
+.backToTop {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #992020;
+  color: #0a0a0a;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: background-color 0.3s, transform 0.3s;
+  z-index: 1000;
+}
+
+.backToTop:hover {
+  background-color: #eee;
+  transform: scale(1.1);
+}
+

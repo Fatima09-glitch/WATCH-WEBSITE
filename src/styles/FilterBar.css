@@ -1,0 +1,25 @@
+.filterBar {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+
+.filterBar button {
+  background-color:#992020 ;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 15px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.filterBar button:hover {
+  background-color: #f0f0f0;
+}
+
+.filterBar button.active {
+  background-color: #333;
+  color: white;
+}

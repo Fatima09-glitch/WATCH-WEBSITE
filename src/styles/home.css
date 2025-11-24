@@ -1,0 +1,146 @@
+/* .home {
+  background-color: #0a0a0a;
+  color: white;
+  min-height: 100vh;
+  padding: 40px;
+  text-align: center;
+  
+}
+
+.carouselTitle {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  font-weight: 600;
+}
+
+.carouselContainer {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.carouselItem {
+  text-align: center;
+  color: white;
+  transition: transform 0.3s ease;
+}
+
+.carouselItem:hover {
+  transform: scale(1.03);
+}
+
+.carouselItem h2 {
+  margin-top: 10px;
+  font-size: 1.5rem;
+}
+
+.carouselItem p {
+  font-size: 1.1rem;
+  color: #f0c330;
+}
+
+.carouselImage {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(255, 255, 255, 0.1);
+}
+
+.carouselInfo {
+  position: absolute;
+  bottom: 30px;
+  left: 30px;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 15px 25px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.carouselInfo h2 {
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.carouselInfo p {
+  font-size: 1.1rem;
+  color: #ffcc00;
+}
+
+
+.movieDetailContent {
+  display: flex;
+  background: #111;
+  padding: 30px;
+  border-radius: 15px;
+  gap: 30px;
+  max-width: 900px;
+  color: #fff;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.movieDetailContent img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.movieDetailText {
+  max-width: 500px;
+}
+
+ */
+.homeSection {
+  background-color: #1a1a1a;
+  padding: 40px 40px;
+  width: 100%;
+  color: #992020;
+  font-size: 1.3rem;
+}
+
+.carouselTitle {
+  color: #992020;
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.carouselContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.carouselItem img {
+  border-radius: 15px;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.carouselInfo {
+  text-align: center;
+  margin-top: 10px;
+  color: #fff;
+}
+
+.watchlistPreview {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px 0;
+  justify-content: center; 
+}
+
+.watchlistImage {
+  width: 300px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.watchlistImage:hover {
+  transform: scale(1.05);
+}

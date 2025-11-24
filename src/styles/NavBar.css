@@ -1,0 +1,121 @@
+.navbar {
+  width: 100%;
+  height: 130px;
+  background: #992020;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 1000;
+}
+
+/* logo */
+.navbar-left .navbar-logo {
+  width: 100px;       /* adjust size as needed */
+  height: 100px;      /* make width = height for perfect circle */
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;  /* ensures image fills circle without distortion */
+  border: 2px solid #0a0a0a;
+  
+}
+
+.navProfile {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 6px;
+  color: white;
+  text-decoration: none;
+}
+
+.navProfile:hover {
+  opacity: 0.8;
+}
+
+.userIcon {
+  font-size: 24px;
+}
+
+
+
+/* links (desktop) */
+.navbar-links {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+}
+
+.navbar-links a {
+  color:#0a0a0a;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 0.2s ease;
+}
+
+.navbar-links a:hover {
+  color: #f5f5f6;
+}
+
+/* burger button (hidden on desktop) */
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 6px;
+}
+
+/* ---------- Mobile behavior ---------- */
+@media (max-width: 768px) {
+  /* show the burger */
+  .menu-toggle {
+    display: block;
+  }
+
+  /* hide desktop links by default */
+  .navbar-links {
+    display: none;
+    position: absolute;
+    top: 110px;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background: #992020;
+    flex-direction: column;
+    gap: 18px;
+    padding: 18px 0;
+    box-sizing: border-box;
+    align-items: center;
+    transform: translateY(-10px);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 220ms ease;
+  }
+
+  /* when active, show links */
+  .navbar-links.active {
+    display: flex;
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .navbar-links a {
+    font-size: 18px;
+    padding: 6px 12px;
+  }
+}
+
+
+/* make sure nothing else accidentally hides these */
+.navbar, .navbar * {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
